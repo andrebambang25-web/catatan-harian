@@ -1,50 +1,93 @@
-# Welcome to your Expo app 👋
+# 📔 Aplikasi Catatan Harian (Expo React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplikasi Catatan Harian adalah aplikasi mobile sederhana yang dibuat menggunakan **Expo (React Native)**.  
+Aplikasi ini bertujuan untuk membantu pengguna mencatat aktivitas, perasaan, atau kejadian penting setiap hari dengan tampilan yang sederhana, cerah, dan mudah digunakan.
 
-## Get started
+Aplikasi ini dikembangkan sebagai **Tugas Proyek Individu** pada mata kuliah pengembangan aplikasi mobile.
 
-1. Install dependencies
+---
 
+| Screenshot | Screenshot |
+|-----------|------------|
+<img src="img/WhatsApp Image 2025-12-28 at 00.05.32.jpeg" width="400">
+<img src="img/WhatsApp Image 2025-12-28 at 00.05.32 (1).jpeg" width="400">
+<img src="img/WhatsApp Image 2025-12-28 at 00.05.33.jpeg" width="400">
+
+---
+
+## 🎯 Tujuan Pembuatan
+- Memahami alur pengembangan aplikasi mobile menggunakan Expo (React Native)
+- Menerapkan komponen dasar React Native (View, Text, Button, TextInput, dll)
+- Membuat aplikasi mobile sederhana sesuai kreativitas mahasiswa
+- Menyajikan hasil karya melalui media sosial (Instagram)
+- Mendukung promosi **Universitas Faletehan** melalui konten digital kreatif
+
+---
+
+## 📱 Fitur Aplikasi
+- **Home Screen**
+  - Menampilkan judul aplikasi dan navigasi utama
+- **Tambah Catatan**
+  - Pengguna dapat menulis dan menyimpan catatan harian
+- **Daftar Catatan**
+  - Menampilkan seluruh catatan yang telah disimpan
+- **Penyimpanan Lokal**
+  - Menggunakan AsyncStorage sehingga data tidak hilang saat aplikasi ditutup
+- **UI Cerah & Sederhana**
+  - Tampilan bersih, warna cerah, dan mudah digunakan
+
+---
+
+## 🛠️ Teknologi yang Digunakan
+- **Expo (React Native)**
+- JavaScript / TypeScript
+- Expo Router (Navigasi)
+- AsyncStorage
+- Expo Go / Emulator Android
+- EAS Build (APK)
+
+---
+
+## 📂 Struktur Folder
+
+
+---
+
+## ▶️ Cara Menjalankan Aplikasi
+1. Pastikan Node.js sudah terinstall
+2. Install Expo CLI
    ```bash
-   npm install
-   ```
+   npm install -g expo-cli
 
-2. Start the app
+npm install
 
-   ```bash
-   npx expo start
-   ```
+npm start
 
-In the output, you'll find options to open the app in a
+Build APK (Opsional)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Aplikasi ini dapat dibuild menjadi file APK menggunakan EAS Build:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+eas build -p android --profile preview
 
-## Get a fresh project
+Identitas Pengembang
 
-When you're ready, run:
+Nama : Andre Bambang Priyono
+NIM : 1123031019
+Universitas : Universitas Faletehan
 
-```bash
-npm run reset-project
-```
+Penutup
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Aplikasi Catatan Harian ini diharapkan dapat menjadi sarana pembelajaran dalam memahami dasar pengembangan aplikasi mobile menggunakan Expo (React Native) serta meningkatkan kreativitas mahasiswa dalam membuat dan mempresentasikan karya digital.
 
-## Learn more
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Kalau mau, aku bisa:
+- ✨ Menyesuaikan README dengan **nama aplikasi versimu**
+- 📸 Menambahkan **section screenshot**
+- 🎓 Membuat versi **lebih singkat (khusus dosen)**
+- 📱 Menambahkan **link Instagram & APK**
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Tinggal bilang:  
+**“sesuaikan README”** atau **“sudah oke”** 👍
+# Catatan-Harian
